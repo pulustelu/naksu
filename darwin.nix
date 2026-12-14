@@ -65,6 +65,7 @@ in
       "tailscale-app"
       "telegram"
       "ukelele"
+      "vlc"
       "zotero"
     ];
   };
